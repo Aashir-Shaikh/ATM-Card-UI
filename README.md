@@ -64,7 +64,7 @@ The card includes:
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/your-username/ATM-Card-UI.git
+   git clone https://github.com/Aashir-Shaikh/ATM-Card-UI.git
    ```
 
 2. **Place image assets** (`Chip.png`, `master card.png`, `Background Image.png`) in the root directory.
